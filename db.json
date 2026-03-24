@@ -1,0 +1,5504 @@
+{
+  "events": [
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-02-26T02:31:19.903Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 4734
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-02-26T05:03:38.543Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 5689
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-02-26T05:16:48.053Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 6759
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-02-26T09:06:52.005Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 1056
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-02-26T09:53:35.221Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 8683
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-02-26T10:08:19.838Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 8384
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-02-26T12:23:19.641Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 21
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-02-26T12:57:50.155Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7845
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-02-26T13:17:11.330Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 1438
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-02-26T15:10:07.322Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7601
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-02-26T15:20:31.696Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 8811
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-02-26T15:28:33.445Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 9625
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-02-26T16:01:55.465Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 2337
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-02-26T16:17:20.411Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 3494
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-02-26T18:45:01.246Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7693
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-02-26T20:19:05.479Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 1598
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-02-26T22:42:48.718Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 1987
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-02-27T04:43:10.016Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 1587
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-02-27T12:05:31.713Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7254
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-02-27T20:22:37.893Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 2468
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-02-27T22:24:24.964Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 1646
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-02-28T00:51:07.145Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 5513
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-02-28T03:56:56.551Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 2463
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-02-28T15:20:56.970Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 4644
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-02-28T15:26:47.302Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 3744
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-01T00:01:09.180Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 3274
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-01T04:08:44.428Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 2473
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-01T04:53:50.750Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 3880
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-01T09:40:08.231Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 4714
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-01T15:11:04.809Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 886
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-01T16:43:34.846Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 2971
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-01T17:24:37.304Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 8070
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-01T18:27:33.018Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 7149
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-01T22:30:59.706Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 196
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-01T23:25:43.977Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 8918
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-02T02:54:30.925Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 1751
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-02T04:08:35.329Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 5923
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-02T05:18:26.501Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 3371
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-02T08:13:03.184Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 4145
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-02T10:26:30.848Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 849
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-02T10:26:44.763Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 385
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-02T11:11:44.128Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 8782
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-02T16:49:07.283Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 2139
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-02T17:26:40.774Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 9589
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-02T19:10:07.653Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 5177
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-02T19:34:24.535Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 8929
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-03T02:58:43.376Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 2287
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-03T06:24:56.630Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 4204
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-03T10:25:37.027Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 7055
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-03T11:06:50.960Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 1619
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-03T15:48:51.737Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7251
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-03T15:56:14.351Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 8821
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-03T17:32:32.170Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 3228
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-03T22:51:31.167Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 5176
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-04T05:03:53.276Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 1064
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-04T06:44:41.372Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 3475
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-04T12:20:52.442Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 1200
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-04T12:53:05.425Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 8571
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-04T15:21:09.888Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 564
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-04T17:14:45.969Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 1885
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-04T20:57:00.490Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 5571
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-04T22:23:15.295Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 8375
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-05T01:58:22.657Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 8727
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-05T04:11:17.177Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 179
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-05T09:59:23.065Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 4741
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-05T10:15:11.798Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 2730
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-05T10:42:59.661Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 581
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-05T10:52:41.013Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 3155
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-05T11:47:54.234Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 8882
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-05T18:53:14.535Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 3646
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-05T19:29:38.956Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 9155
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-05T20:22:48.819Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 8290
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-06T02:09:12.405Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 5091
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-06T03:15:41.593Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 6964
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-06T05:16:55.624Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 3222
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-06T06:57:06.154Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 4284
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-06T16:34:43.087Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 8192
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-06T17:44:37.747Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 2855
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-07T02:00:49.746Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 4037
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-07T02:02:17.490Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 8924
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-07T05:43:44.511Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 7896
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-07T07:21:23.825Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 8649
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-07T08:17:04.429Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 8769
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-07T08:23:33.742Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 1043
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-07T08:23:58.262Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 1407
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-07T09:08:06.934Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 6267
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-07T16:42:08.672Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 9477
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-07T17:37:55.825Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 7703
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-07T18:05:07.099Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 818
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-07T21:44:35.308Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 7268
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-07T22:56:52.089Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 677
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-08T02:03:22.394Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 8351
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-08T02:04:56.295Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 8147
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-08T07:45:42.700Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 4602
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-08T09:42:29.717Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 4009
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-08T09:50:00.243Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 20
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-08T10:04:26.257Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 3885
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-08T14:33:54.432Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 5928
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-08T16:42:50.779Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 3970
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-08T18:11:33.910Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 6525
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-09T03:49:35.360Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 714
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-09T13:00:37.866Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 6216
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-09T14:34:47.631Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 2106
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-09T21:59:30.715Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 9658
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-09T22:01:29.542Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 5663
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-10T00:41:05.767Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 2809
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-10T01:00:58.562Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 8745
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-10T07:02:44.006Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 6554
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-10T07:59:32.414Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 5464
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-10T09:27:37.329Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 135
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-10T11:25:00.361Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 5744
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-10T12:27:22.284Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 8291
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-10T19:06:16.210Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 6759
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-10T19:20:04.660Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 2244
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-10T21:05:41.193Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 2356
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-10T22:11:19.791Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 3135
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-11T00:15:10.625Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 3510
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-11T00:40:13.936Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 9614
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-11T04:21:54.014Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 2176
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-11T05:00:37.759Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 1401
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-11T07:30:35.269Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 6716
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-11T08:36:12.244Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 4607
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-11T09:58:57.550Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 1043
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-11T10:06:42.687Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 8660
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-11T13:54:04.409Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 6390
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-11T13:58:00.225Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 6571
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-11T15:04:51.178Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 8200
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-11T17:53:52.061Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 7251
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-11T18:02:51.125Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 1564
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-11T20:40:51.681Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 3416
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-12T00:50:55.396Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 8519
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-12T10:13:29.871Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 3548
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-12T14:03:09.406Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 4528
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-12T15:28:21.626Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 132
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-12T18:34:15.194Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 6091
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-12T22:32:43.250Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 9383
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-13T00:13:57.687Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 5309
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-13T03:31:34.750Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 5263
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-13T05:31:52.047Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 8568
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-13T14:12:42.056Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 6293
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-13T23:19:10.989Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 2941
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-14T00:11:15.077Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 4499
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-14T02:40:11.427Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 8755
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-14T03:51:03.353Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7048
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-14T06:18:52.122Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 4272
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-14T06:19:03.034Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 9962
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-14T18:45:03.175Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 4500
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-14T21:02:25.671Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 6493
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-14T22:18:00.582Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 220
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-15T00:46:07.306Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 4078
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-15T05:52:08.274Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 2139
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-15T09:55:40.058Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 4878
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-15T09:56:30.216Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 879
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-15T14:25:28.653Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 8415
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-15T14:56:02.339Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 5816
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-16T07:30:05.993Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 272
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-16T11:20:28.190Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 8573
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-16T13:01:55.920Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 6857
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-16T16:23:23.077Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 2991
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-16T18:25:33.903Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 1843
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-16T22:19:08.719Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 5947
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-17T03:52:54.152Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 9572
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-17T04:32:27.308Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 2986
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-17T07:01:05.593Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 1974
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-17T09:33:21.310Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 8756
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-17T15:54:58.714Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 8541
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-17T16:42:36.370Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 1994
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-17T16:43:34.343Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 787
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-17T18:46:55.310Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 798
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-17T23:04:01.408Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 693
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-18T03:50:14.816Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 5396
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-18T07:46:01.416Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 4837
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-18T11:33:38.718Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 5589
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-18T13:02:54.633Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 8460
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-18T15:50:52.016Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 4107
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-18T19:33:06.633Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 2635
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-18T21:40:10.792Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 1209
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-19T04:39:12.828Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 8415
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-19T10:55:06.094Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 8074
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-19T10:59:12.196Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 7584
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-19T11:20:04.478Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 3321
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-19T15:19:36.480Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 8698
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-19T18:23:40.074Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 5769
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-19T19:45:18.023Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 469
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-20T00:45:45.607Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 2376
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-20T01:04:46.981Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 8679
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-20T01:36:38.633Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 3961
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-20T06:01:11.153Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 7160
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-20T09:42:07.607Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 3611
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-20T12:30:28.498Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 7277
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-20T13:04:00.936Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 578
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-20T14:22:20.364Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 8587
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-20T18:54:16.533Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 1952
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-20T21:15:07.033Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 5944
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-20T21:39:05.616Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 6393
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-20T22:43:20.752Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 6627
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-20T22:44:50.607Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 6866
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-21T00:14:48.894Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 7206
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-21T04:55:53.906Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 5470
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-21T07:38:20.874Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 5395
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-21T12:04:23.188Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 462
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-21T14:26:53.119Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 2897
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-21T16:10:39.416Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 7298
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-21T17:26:43.850Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 5204
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-21T23:19:44.649Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7894
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-22T00:27:28.411Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 7619
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-22T03:47:09.335Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 5737
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-22T04:30:31.523Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 5214
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-22T05:25:23.060Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 79
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-22T06:56:08.498Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 459
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-22T11:39:10.676Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 7730
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-22T15:13:52.010Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 5283
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-22T15:37:00.581Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 9724
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-22T16:39:54.281Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 9383
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-23T02:09:08.778Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 5597
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-23T06:03:13.763Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 9787
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-23T06:15:03.711Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 2531
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-23T15:16:19.058Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 1506
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-23T17:04:22.304Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 4928
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-23T17:34:36.623Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 352
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-23T23:05:36.524Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 7529
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-24T00:53:57.463Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 5535
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-24T06:36:40.717Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 4300
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-24T08:52:20.415Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7064
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-24T12:54:20.127Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7171
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-24T16:00:35.575Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 7023
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-24T21:58:57.994Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 1077
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-24T22:11:15.974Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 107
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-25T00:14:01.713Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 981
+      }
+    },
+    {
+      "event": "task_completed",
+      "timestamp": "2026-03-25T05:36:56.685Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 7250
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-25T06:50:13.860Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 3472
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-25T10:03:48.193Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 3941
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-25T10:57:47.455Z",
+      "user": {
+        "id": "u7",
+        "name": "Chris",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 6504
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-25T12:29:10.068Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 5948
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-25T12:40:41.515Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 2314
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-25T15:55:08.789Z",
+      "user": {
+        "id": "u4",
+        "name": "Jane",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 6520
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-25T20:39:20.104Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 9799
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-25T21:36:11.051Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": false,
+        "duration_ms": 752
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-25T21:40:31.660Z",
+      "user": {
+        "id": "u5",
+        "name": "Peter",
+        "properties": {
+          "role": "manager",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 8525
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-25T22:07:44.445Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 5692
+      }
+    },
+    {
+      "event": "signup",
+      "timestamp": "2026-03-25T22:26:30.718Z",
+      "user": {
+        "id": "u3",
+        "name": "John",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 6403
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-25T22:50:11.319Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 6249
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-26T05:25:29.320Z",
+      "user": {
+        "id": "u6",
+        "name": "Mary",
+        "properties": {
+          "role": "tester",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "medium",
+        "has_location": true,
+        "duration_ms": 9467
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-26T07:30:28.458Z",
+      "user": {
+        "id": "u9",
+        "name": "Michael",
+        "properties": {
+          "role": "tester",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 151
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-26T07:40:26.719Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 5397
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-26T08:18:39.124Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": true,
+        "duration_ms": 3796
+      }
+    },
+    {
+      "event": "logout",
+      "timestamp": "2026-03-26T12:22:50.647Z",
+      "user": {
+        "id": "u8",
+        "name": "Jennifer",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": false,
+        "duration_ms": 6601
+      }
+    },
+    {
+      "event": "task_deleted",
+      "timestamp": "2026-03-26T14:27:32.074Z",
+      "user": {
+        "id": "u10",
+        "name": "Linda",
+        "properties": {
+          "role": "developer",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 7219
+      }
+    },
+    {
+      "event": "login",
+      "timestamp": "2026-03-26T23:15:23.709Z",
+      "user": {
+        "id": "u2",
+        "name": "Adaba",
+        "properties": {
+          "role": "manager",
+          "plan": "paid",
+          "device": {
+            "type": "desktop",
+            "os": "windows",
+            "version": "11"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "high",
+        "has_location": false,
+        "duration_ms": 2861
+      }
+    },
+    {
+      "event": "task_created",
+      "timestamp": "2026-03-26T23:24:06.277Z",
+      "user": {
+        "id": "u1",
+        "name": "Ruthvikh",
+        "properties": {
+          "role": "developer",
+          "plan": "free",
+          "device": {
+            "type": "mobile",
+            "os": "android",
+            "version": "14"
+          }
+        }
+      },
+      "properties": {
+        "task_priority": "low",
+        "has_location": true,
+        "duration_ms": 4133
+      }
+    }
+  ]
+}
